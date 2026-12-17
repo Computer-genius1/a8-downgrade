@@ -33,6 +33,14 @@ The project documentation and release notes will be updated as implementation an
 
 This repository is at the beginning of development. Implementation details, supported device identifiers, prerequisites, and tested downgrade procedures will be documented here as they are established.
 
+## Video guide
+
+A video guide has been shared as a helpful reference for the downgrade process:
+
+[Watch the A8 downgrade guide on YouTube](https://www.youtube.com/watch?v=L9xpam8QLCU)
+
+This is an external, community-provided resource and is not an official project tutorial. Review it carefully and confirm that its instructions apply to your exact device and intended iOS version before proceeding.
+
 ## Important notes
 
 - **Back up your device first.** A downgrade can erase data.
