@@ -51,9 +51,15 @@ This repository is at the beginning of development. Implementation details, supp
 - [ ] Test procedures on real supported hardware
 - [ ] Publish usage instructions and known limitations
 
-## Contributions
+## Project access and licensing
 
-Issues, compatibility reports, testing feedback, and technical contributions are welcome. When reporting a result, include the exact device model, current iOS version, destination version, and any error messages.
+This project will **not be open source**. The source code and implementation will remain proprietary and will not be published for public modification or redistribution.
+
+However, the tool will be **free to use**. No purchase is required to use the released tool. Free to use does not mean open source, and does not grant permission to copy, modify, redistribute, or repackage the project or its source code.
+
+## Feedback and bug reports
+
+Issues, compatibility reports, and testing feedback are welcome. When reporting a result, include the exact device model, current iOS version, destination version, and any error messages.
 
 ## Disclaimer
 
