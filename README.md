@@ -46,9 +46,15 @@ A target version should not be taken as a guarantee that a working downgrade is 
 - [Installation](docs/INSTALLATION.md)
 - [Usage workflow](docs/USAGE.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
-- [Project roadmap](ROADMAP.md)
+- [Project roadmap and planned versions](ROADMAP.md)
 - [Changelog](CHANGELOG.md)
 - [Project terms](TERMS.md)
+
+## Development priorities
+
+The next planned milestone is **1.1.0**, focused on device detection, compatibility and preflight checks, guided operation, and diagnostic logging. Later milestones may add firmware-file verification and recovery assistance. All features remain subject to technical feasibility and testing.
+
+See the [full roadmap](ROADMAP.md) for version goals, release gates, and current device research status.
 
 ## Video guide
 
