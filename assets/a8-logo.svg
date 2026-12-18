@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">A8 Downgrade Tool logo</title>
+  <desc id="desc">A glowing blue rounded square containing a stylized A8 chip mark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24364f"/><stop offset="1" stop-color="#050a13"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8de7ff"/><stop offset=".5" stop-color="#168cff"/><stop offset="1" stop-color="#0752b8"/></linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="44" y="44" width="424" height="424" rx="86" fill="url(#bg)" stroke="url(#edge)" stroke-width="12" filter="url(#glow)"/>
+  <g fill="none" stroke="#dff6ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 119 157 286h198L256 119Z"/>
+    <path d="m207 245 49-83 49 83"/>
+  </g>
+  <text x="256" y="385" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="100" font-weight="800" text-anchor="middle" letter-spacing="-5">A8</text>
+  <path d="M164 414h184" stroke="#38aaff" stroke-width="8" stroke-linecap="round"/>
+</svg>
